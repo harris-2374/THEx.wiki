@@ -19,8 +19,7 @@ Steps:
    - Mac OS installation [documentation](https://docs.conda.io/projects/conda/en/latest/user-guide/install/macos.html)
    - Linux installation [documentation](https://docs.conda.io/projects/conda/en/latest/user-guide/install/linux.html)
 2. Add required channels
-   > $ conda config --add channels bioconda
-   >
+   > $ conda config --add channels bioconda  
    > $ conda config --add channels conda-forge
 3. Create a new conda environment
    > $ conda create -n thex_env

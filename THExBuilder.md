@@ -74,8 +74,8 @@ System Options:
   --cpu                 Number of CPUs to use (default is system max)
 
 Program Options:
-  --trimal-path              Path to trimal installation (default: trimal)
-  --iqtree-path              Path to iqtree installation (default: iqtree)
+  --trimal-path         Path to trimal installation (default: trimal)
+  --iqtree-path         Path to iqtree installation (default: iqtree)
 ```
 
 # Input Files

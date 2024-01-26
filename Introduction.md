@@ -10,7 +10,7 @@ THEx for Windows now ships with THExBuilder. However, Trimal and IQ-Tree are not
 
 THEx is supported by most major browsers (Google Chrome, Safari, Firefox, etc.) except Internet Explorer.
 
-# Conda Installation
+# Installation
 
 Steps:
 

@@ -4,7 +4,7 @@ Tree House Explorer (THEx) is a novel phylogenomic genome browser that hosts a g
 
 # THEx on Windows
 
-THEx for Windows now ships with THExBuilder. However, Trimal and IQ-Tree are not included in the dependencies on Conda, so those have to be manually installed and the paths to the executables provided to the --trimal-path and --iqtree-path arguments. These parameters are also available to Mac and Linux users, so local installations of the two programs can also be used if desired.
+THEx for Windows now ships with THExBuilder. However, Trimal and IQ-Tree are not included in the dependencies on Conda, so those have to be manually installed and the paths to the executables provided to the _--trimal-path_ and _--iqtree-path_ arguments. These parameters are also available to Mac and Linux users, so local installations of the two programs can also be used if desired.
 
 # Browser Support
 

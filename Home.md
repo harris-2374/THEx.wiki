@@ -12,8 +12,6 @@ THEx is supported by most major browsers (Google Chrome, Safari, Firefox, etc.) 
 
 # Installation
 
-Steps:
-
 1. Install [Miniconda](https://docs.conda.io/en/latest/miniconda.html)
    - Windows 10 installation [documentation](https://docs.conda.io/projects/conda/en/latest/user-guide/install/windows.html)
    - Mac OS installation [documentation](https://docs.conda.io/projects/conda/en/latest/user-guide/install/macos.html)

@@ -3,6 +3,7 @@
 To launch THEx, activate your THEx conda environment and run.
 
 ```none
+conda activate thex_env
 thex
 ```
 

@@ -6,6 +6,7 @@
 
 ## THExBuilder ([details](https://github.com/harris-2374/THEx/wiki/THExBuilder))
 *  [Usage](https://github.com/harris-2374/THEx/wiki/THExBuilder#usage)
+*  [THExBuilder on Windows](https://github.com/harris-2374/THEx/wiki/THExBuilder#thexbuilder-on-windows)
 *  [Input Files](https://github.com/harris-2374/THEx/wiki/THExBuilder#input-files)
 *  [Tree Viewer Pipeline](https://github.com/harris-2374/THEx/wiki/THExBuilder#tree-viewer-pipeline)
 *  [Start-to-Finish Run](https://github.com/harris-2374/THEx/wiki/THExBuilder#start-to-finish-run)

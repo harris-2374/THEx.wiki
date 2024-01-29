@@ -2,6 +2,7 @@
 
 ## THEx ([details](https://github.com/harris-2374/THEx/wiki/THEx))
 * [Getting Started](https://github.com/harris-2374/THEx/wiki/THEx#getting-started)
+* [Usage](https://github.com/harris-2374/THEx/wiki/THEx#usage)
 
 ## THExBuilder ([details](https://github.com/harris-2374/THEx/wiki/THExBuilder))
 *  [Usage](https://github.com/harris-2374/THEx/wiki/THExBuilder#usage)

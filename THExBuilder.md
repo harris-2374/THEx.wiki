@@ -78,6 +78,10 @@ Program Options:
   --iqtree-path         Path to iqtree installation (default: iqtree)
 ```
 
+# THExBuilder on Windows
+
+THEx for Windows now comes with THExBuilder. However, [Trimal](http://trimal.cgenomics.org/) and [IQ-Tree](http://www.iqtree.org/) are not included in the dependencies on Conda, so those have to be manually installed. Paths to the executables can be provided to the _--trimal-path_ and _--iqtree-path_ arguments. These parameters are also visible to Mac and Linux users.
+
 # Input Files
 
 All of the pipelines for THExBuilder start with multiple-sequence alignment fasta files, organized within a single directory. Each multiple-sequence alignment fasta file ideally represents a single chromosome, but scaffold level assemblies can also be used with the caveat that there is no way to link scaffolds into pseudo-chromosomes within the pipeline or application. Input fasta files can be compressed using bgzip or uncompressed.

@@ -245,7 +245,7 @@ thexb --rootTV sample1 sample2 \
 
 # Signal Tracer p-Distance Pipeline
 
-The Signal Tracer pipeline is a single script that calculates raw, uncorrected p-distance between a reference and other taxon of one or more multi-alignment fasta files. There are two ways to run the pipeline, you can provide a single multi-alignment fasta file or a directory of multi-alignment fasta files. The directory of files is typically the input directory used for the entire Tree Viewer pipeline that is ideally a multi-alignment fasta file for each chromosome. The script enables users to include or exclude missing data in the p-distance calculation by providing the --pdist_ignore_missing argument, and also the --pdist_missing_character if missing data is represented by something other than "N".
+The Signal Tracer pipeline is a single script that calculates raw, uncorrected p-distance between a reference and query samples of one or more multi-alignment fasta files. There are two ways to run the pipeline, you can provide a single multi-alignment fasta file or a directory of multi-alignment fasta files. The directory of files is typically the input directory used for the entire Tree Viewer pipeline that is ideally a multi-alignment fasta file for each chromosome. The script enables users to include or exclude missing data in the p-distance calculation by providing the --pdist_ignore_missing argument, and also the --pdist_missing_character if missing data is represented by something other than "N".
 
 ```none
 thexb --pdistance \
@@ -254,6 +254,15 @@ thexb --pdistance \
   -r Tiger \
   -w 100kb \
   --pdist_threshold 0.75
+```
+
+# Example Run
+Users can test their installation by running the example dataset provided in "example_data/THExBuilder". From the THExBuilder example data directory, run the following commands. The additional "chromosome-lengths.bed" file is provided to look at the results in THEx.
+
+```none
+gunzip msa/chrE3.fasta.gz
+thexb --tv_all -c config.ini
+thexb --pdistance -i msa -o test_pdist -r FCA -w 100kb --pdist_threshold 0.75
 ```
 
 # References

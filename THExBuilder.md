@@ -257,13 +257,15 @@ thexb --pdistance \
 ```
 
 # Example Run
-Users can test their installation by running the example dataset provided in "example_data/THExBuilder". From the THExBuilder example data directory, run the following commands. The additional "chromosome-lengths.bed" file is provided to look at the results in THEx.
+Users can test their installation by running the example dataset provided in "example_data/THExBuilder". From the THExBuilder example data directory, run the following commands.
 
 ```none
 gunzip msa/chrE3.fasta.gz
 thexb --tv_all -c config.ini
 thexb --pdistance -i msa -o test_pdist -r FCA -w 100kb --pdist_threshold 0.75
 ```
+
+The additional "chromosome-lengths.bed" file is provided to look at the results in THEx.
 
 # References
 

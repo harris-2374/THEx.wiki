@@ -1,19 +1,5 @@
-# Getting Started
+# Tree House Explorer
 
-To launch THEx, activate your THEx conda environment and run.
+## [THEx](https://github.com/harris-2374/THEx/wiki/THEx)
 
-```none
-conda activate thex_env
-thex
-```
-
-```none
-usage: thex [--host HOST] [--port PORT]
-
-optional arguments:
-  -v, --version Print version
-  --host HOST   Host address (default: 127.0.0.1)
-  --port PORT   Port number (default: 8050)
-```
-
-Once the session is running, the message `Tree House Explorer running on http://127.0.0.1:8050/` will appear. Click or copy/paste the address into your browser to access your session.
+## [THExBuilder](https://github.com/harris-2374/THEx/wiki/THExBuilder)

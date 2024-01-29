@@ -12,7 +12,7 @@
    * [2. Trimal Gap Trimming](https://github.com/harris-2374/THEx/wiki/THExBuilder#2-trimal-gap-trimming)
    * [3. Pairwise Distance + Coverage Filter](https://github.com/harris-2374/THEx/wiki/THExBuilder#3-pairwise-distance--coverage-filter)
    * [4. IQ-Tree: Maximum Likelihood Phylogeny Inference](https://github.com/harris-2374/THEx/wiki/THExBuilder#4-iq-tree-maximum-likelihood-phylogeny-inference)
-  * [5. Topobinner](https://github.com/harris-2374/THEx/wiki/THExBuilder#5-topobinner)
+   * [5. Topobinner](https://github.com/harris-2374/THEx/wiki/THExBuilder#5-topobinner)
 * [Topobinner Alternative](https://github.com/harris-2374/THEx/wiki/THExBuilder#topobinner-alternative)
 * [Additional Tree Viewer Pipeline Tools](https://github.com/harris-2374/THEx/wiki/THExBuilder#additional-tree-viewer-pipeline-tools)
 * [Root trees in a Tree Viewer file](https://github.com/harris-2374/THEx/wiki/THExBuilder#root-trees-in-a-tree-viewer-file)

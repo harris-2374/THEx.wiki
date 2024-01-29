@@ -17,4 +17,5 @@
 * [Additional Tree Viewer Pipeline Tools](https://github.com/harris-2374/THEx/wiki/THExBuilder#additional-tree-viewer-pipeline-tools)
 * [Root trees in a Tree Viewer file](https://github.com/harris-2374/THEx/wiki/THExBuilder#root-trees-in-a-tree-viewer-file)
 * [Signal Tracer p-Distance Pipeline](https://github.com/harris-2374/THEx/wiki/THExBuilder#signal-tracer-p-distance-pipeline)
+* [Example Run](https://github.com/harris-2374/THEx/wiki/THExBuilder#example-run)
 * [References](https://github.com/harris-2374/THEx/wiki/THExBuilder#references)

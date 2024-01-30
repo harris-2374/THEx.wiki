@@ -9,7 +9,7 @@
 *  [THExBuilder on Windows](https://github.com/harris-2374/THEx/wiki/THExBuilder#thexbuilder-on-windows)
 *  [Input Files](https://github.com/harris-2374/THEx/wiki/THExBuilder#input-files)
 *  [Tree Viewer Pipeline](https://github.com/harris-2374/THEx/wiki/THExBuilder#tree-viewer-pipeline)
-*  [Start-to-Finish Run](https://github.com/harris-2374/THEx/wiki/THExBuilder#start-to-finish-run)
+   *  [Start-to-Finish Run](https://github.com/harris-2374/THEx/wiki/THExBuilder#start-to-finish-run)
    * [1. Fasta Windowing](https://github.com/harris-2374/THEx/wiki/THExBuilder#1-fasta-windowing)
    * [2. Trimal Gap Trimming](https://github.com/harris-2374/THEx/wiki/THExBuilder#2-trimal-gap-trimming)
    * [3. Pairwise Distance + Coverage Filter](https://github.com/harris-2374/THEx/wiki/THExBuilder#3-pairwise-distance--coverage-filter)
